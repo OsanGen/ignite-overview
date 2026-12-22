@@ -108,6 +108,14 @@ footer {justify-content:space-between;padding:0 0 5px;border:0}
 #dots button::before {content:"";width:min(7px,45%);height:7px;background:#3b4352;border-radius:16px}
 #dots button.past::before {background:var(--accent);opacity:.55}
 #dots [aria-current]::before {background:var(--accent);width:min(21px,90%)}
+.sum {width:100%;border-collapse:collapse;font-size:clamp(.88rem,3.9vw,1.12rem);font-variant-numeric:tabular-nums}
+.sum th,.sum td {padding:.42em .2em;border-bottom:1px solid #ffffff1c;text-align:right;font-weight:inherit}
+.sum th:first-child {text-align:left}
+.sum thead th {color:#ccd5e4;font-weight:650;font-size:.92em}
+.sum small {color:#aab4c5;font-size:.82em}
+.sum .rule>* {border-top:1px solid #ffffff55}
+.sum .strong td {font-weight:760}
+.sum .mark {color:var(--accent)}
 @media (hover:hover) {
   .chapter:hover .name {color:var(--accent)}
   .chapter:hover .go,.round:hover {background:var(--accent);color:var(--ink)}
@@ -357,6 +365,12 @@ const chapters = [
     color: "#63b6ff", cover: "folder",
     groups: [
       {
+        lead: "🚦 START: Check which path this is:",
+        items: [
+          ["RFP: we run Ignite, and the buyer gets the finished work. Licenses are a separate path for later.", "fork", "x"]
+        ]
+      },
+      {
         lead: "🔍 STEP A: Identify ALL deliverables listed within the RFP and extract all relevant details about each deliverable to determine:",
         items: [
           ["Specific deliverable classification.", "folder", "tag"],
@@ -371,6 +385,7 @@ const chapters = [
           ["Benchmark the labor hours required to complete each deliverable.", "bars", "clock"],
           ["Benchmark the hourly cost of hiring the appropriate worker type.", "person", "coin"],
           ["Calculate the total labor cost per deliverable (labor hours × hourly cost).", "clock", "coin", "cash", "times"],
+          ["Include the easy-to-miss work: guides, reports, test plans, training, and meetings.", "folder", "lens"],
           ["Calculate the total manual labor cost across all deliverables.", "calculator", "stack"]
         ]
       }
@@ -398,10 +413,10 @@ const chapters = [
       {
         lead: "⏱️ STEP C: Estimate the human labor hours required to complete each Ignite-enabled deliverable:",
         items: [
-          ["Conduct mock simulations of the deliverable creation process using Ignite.", "browser", "play"],
+          ["Conduct mock simulations of the deliverable creation process using Ignite. Times are estimates until someone clocks the real thing.", "browser", "play"],
           ["Estimate active human labor hours for prompting, interacting with the interface, monitoring, reviewing, and correcting outputs.", "person", "timer"],
           ["Distinguish total AI execution time from active human labor time.", "chip", "clock", "person", "compare"],
-          ["Account for any remaining manual work.", "folder", "tools"]
+          ["Account for any remaining manual work. Meetings and reports cost the same both ways.", "folder", "tools"]
         ]
       }
     ]
@@ -422,7 +437,9 @@ const chapters = [
         lead: "💵 STEP B: Calculate the cost reduction per deliverable:",
         items: [
           ["Calculate Ignite-enabled labor costs using the appropriate worker types and hourly rates.", "person", "coin", "calculator", "times"],
-          ["Include applicable Ignite execution costs and remaining manual labor costs without double-counting.", "chip", "tools", "calculator", "plus"],
+          ["Add usage: what it costs to generate everything in Ignite (items × price each × tries).", "paper", "coin", "chip", "times"],
+          ["Add remaining manual labor costs without double-counting.", "chip", "tools", "calculator", "plus"],
+          ["Leave out Ignite licenses and seats. The server is its own line.", "tag", "cross"],
           ["Subtract the total Ignite-enabled cost from the original manual labor cost.", "cash", "coin", "stack", "minus"],
           ["Calculate the percentage cost reduction per deliverable and across all deliverables.", "stack", "percent"]
         ]
@@ -433,6 +450,17 @@ const chapters = [
     title: "🟩 STEP 4: Price Savings",
     color: "#55e6ac", cover: "savings",
     groups: [
+      {
+        lead: "🧾 STEP A: Turn cost into price:",
+        items: [
+          ["Add the same markup to both sides.", "cash", "percent"],
+          ["Show building and running separately. Building drops a lot. Running drops a little.", "stack", "savings", "timer", "link"]
+        ]
+      },
+      {
+        lead: "👀 STEP B: See it once with made-up numbers ($50 an hour):",
+        items: [["Graphics drop 80%. Meetings stay the same. So the whole job drops 53%.", "sum", "x"]]
+      },
       {lead: "", items: [["💰 Use that to show the price savings with Ignite.", "savings"]]}
     ]
   }
@@ -456,6 +484,17 @@ function cover(id,final=false) {
   return drawing(orbit + use(id,-72,-72,.9),"-100 -100 200 200",final?"scene":"");
 }
 function scene([,a,b,c,kind]) {
+  if (a==="fork") return drawing(`<path d="M22 102h44q18 0 26-18l6-12q8-18 26-18h34" fill="none" stroke="currentColor" stroke-width="3"/><path d="M66 102q18 0 26 18l6 12q8 18 26 18h40" fill="none" stroke="#6b7689" stroke-width="2.4" stroke-dasharray="3 9"/><circle cx="22" cy="102" r="8" fill="currentColor" stroke="none"/><g transform="translate(212 55)"><g transform="scale(.6)">${orbit}</g>${use("folder",-43,-43,.54)}</g><g transform="translate(212 155)" style="color:#7b879b;--light:#c3cad6;--mid:#5b6678;--deep:#232b38"><circle r="37" fill="none" stroke="#6b7689" stroke-width="1.6" stroke-dasharray="3 7"/>${use("tag",-29,-29,.36)}</g><g stroke="none" font-family="Sora,sans-serif" font-weight="650"><text x="282" y="62" font-size="23" fill="#f6f8ff">RFP</text><text x="264" y="152" font-size="18" fill="#aab4c5">License</text><text x="264" y="172" font-size="13" fill="#aab4c5" font-weight="500">separate, later</text></g>`,"0 0 410 204","scene");
+  if (a==="sum") {
+    const lines = [
+      ["Graphics","<small>40 h</small> $2,000","<small>8 h</small> $400","","mark"],
+      ["Meetings","<small>20 h</small> $1,000","<small>20 h</small> $1,000"],
+      ["Usage","$0","$10"],
+      ["Cost","$3,000","$1,410","rule"],
+      ["Price <small>(× 1.5)</small>","$4,500","$2,115","strong","mark"]
+    ];
+    return `<table class="sum"><thead><tr><td></td><th scope="col">By hand</th><th scope="col">With Ignite</th></tr></thead><tbody>${lines.map(([name,hand,ignite,row="",cell=""])=>`<tr class="${row}"><th scope="row">${name}</th><td>${hand}</td><td class="${cell}">${ignite}</td></tr>`).join("")}</tbody></table>`;
+  }
   if (!b) return cover(a,true);
   if (!c) {
     const pair = `<g transform="translate(187 102)">${orbit}</g>
