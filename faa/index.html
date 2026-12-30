@@ -1,0 +1,1048 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#fbfcfa">
+<title>FAA leadership training · IGNITE</title>
+<style>
+:root{
+ --ink:#102a40;--muted:#485f71;--line:#d8e1e5;--paper:#fbfcfa;--white:#fff;
+ --blue:#105fb3;--blueBg:#e3f1ff;--blueBar:#428be0;--gold:#845006;--goldBg:#fff2c9;--goldBar:#f0b63d;
+ --green:#006652;--greenBg:#d9f5e9;--greenBar:#10987e;--violet:#6340a0;--violetBg:#ede7ff;--violetBar:#9879dd;
+ --rose:#903458;--roseBg:#ffebf1;--base:clamp(16px,1.34vw,21px);--gap:clamp(18px,3.5vh,40px);
+ --radius:20px;--edge:clamp(22px,5vw,90px);
+ font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);
+ font-size:var(--base);line-height:1.4;-webkit-text-size-adjust:100%;font-variant-numeric:tabular-nums
+}
+*{box-sizing:border-box}
+html{scroll-padding-block:80px 100px}
+body,h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0}
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+button,a{font:inherit;color:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{border:0;padding:0;background:none;cursor:pointer;text-align:inherit}
+button:disabled{opacity:.32;cursor:default}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #236bb6;outline-offset:4px}
+button:active:not(:disabled){transform:translateY(1px)}
+[hidden]{display:none!important}
+svg{display:block;max-width:100%;flex:none}
+.icon{width:1.22em;height:1.22em;vertical-align:middle;stroke:currentColor;stroke-width:1.85;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(100% - 2 * var(--edge),1270px);margin-inline:auto}
+header,footer{background:var(--paper);flex:none;z-index:2}
+header{padding-top:env(safe-area-inset-top)}
+.mast,.foot,.brand,.tools,.ctl,.tag,.key,.chip,.jump,.fact,.subrow,.arrows,.mark,.cap,.call,.formula,.talk{display:flex;align-items:center}
+.mast,.foot,.subrow,.jump{justify-content:space-between}
+.mast{height:clamp(65px,9vh,90px);border-bottom:1px solid var(--line)}
+.brand{gap:10px;font-weight:850;letter-spacing:-.035em;font-size:1.01rem}
+.brand svg{width:30px;height:32px}
+.brand small{font-weight:540;font-size:.81rem;color:var(--muted);padding-left:18px;border-left:1px solid #c6d2db;letter-spacing:-.012em;margin-left:8px}
+.tools,.arrows{gap:10px}
+.ctl{justify-content:center;gap:8px;min-height:44px;font-weight:625;letter-spacing:-.012em;font-size:.79rem;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:white}
+.ctl.plain{background:none;border-color:transparent}
+.ctl.dark{background:var(--ink);color:white;border-color:transparent;min-width:112px}
+.ctl.dark .icon{margin-left:5px}
+.ctl.square{min-width:46px;padding-inline:11px}
+.ctl.square .icon{width:21px;height:21px}
+main{flex:1;display:grid;align-items:center;touch-action:pan-y pinch-zoom}
+section{padding-block:clamp(18px,3.4vh,46px);display:grid;gap:var(--gap);min-width:0}
+section:focus{outline:0}
+footer{padding-bottom:env(safe-area-inset-bottom);position:sticky;bottom:0}
+.foot{min-height:clamp(72px,10vh,90px);border-top:1px solid var(--line);gap:24px}
+.cap{gap:.65rem;white-space:nowrap;min-width:12em}
+#counter,.eyebrow,.micro,.kicker,.stat dt,.tabhead,.ticketid,.num,.indexnum{font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;font-weight:650;font-size:.71rem;text-transform:uppercase;line-height:1.28;letter-spacing:.085em}
+#counter{color:var(--blue);font-size:.83rem}
+#topic{color:var(--muted);font-weight:550;font-size:.78rem}
+#rail{display:grid;grid-template-columns:repeat(10,1fr);width:min(46vw,480px);gap:4px}
+#rail button{height:45px;display:grid;align-items:center}
+#rail button:before{content:"";height:5px;border-radius:5px;background:#d7e1e7}
+#rail .done:before{background:#87b6d7}
+#rail [aria-current]:before{background:var(--blue);height:8px}
+.eyebrow,.micro,.kicker,.ticketid,.tabhead,.stat dt{color:var(--muted)}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--blue);margin-bottom:.66rem}
+.eyebrow:before{content:"";width:28px;height:2px;background:currentColor}
+h1{font-size:clamp(36px,4.27vw,70px);font-weight:730;line-height:1.035;letter-spacing:-.054em;text-wrap:balance}
+h2{font-size:1.32rem;line-height:1.16;letter-spacing:-.035em}
+h3{font-size:1rem;line-height:1.25;letter-spacing:-.02em}
+.lead{font-size:clamp(17px,1.55vw,24px);font-weight:420;letter-spacing:-.015em;color:var(--muted);line-height:1.4;margin-top:.7rem;max-width:65ch;text-wrap:pretty}
+.small,.bodycopy,.note,dd,.hint{font-size:.92rem;color:var(--muted);line-height:1.45}
+.small,.hint{font-size:.82rem}
+.hint{margin-top:.42rem}
+b,strong{font-weight:700}
+small{font-size:.8em}
+.blue{--paint:var(--blue);--wash:var(--blueBg);--bar:var(--blueBar)}
+.gold{--paint:var(--gold);--wash:var(--goldBg);--bar:var(--goldBar)}
+.green{--paint:var(--green);--wash:var(--greenBg);--bar:var(--greenBar)}
+.purple{--paint:var(--violet);--wash:var(--violetBg);--bar:var(--violetBar)}
+.rose{--paint:var(--rose);--wash:var(--roseBg);--bar:#d95d8a}
+.tag,.chip{width:fit-content;gap:.45em;border-radius:8px;color:var(--paint);background:var(--wash);font-size:.79rem;font-weight:680;padding:.37rem .64rem;line-height:1.3}
+.chip{background:none;padding:0;letter-spacing:-.01em;font-size:.93rem}
+.chip:before{content:"";height:10px;width:10px;border-radius:50%;background:var(--bar);flex:none}
+.mark{width:2.5rem;height:2.5rem;justify-content:center;color:var(--paint);background:var(--wash);border-radius:14px;flex:none;font-size:1.13rem}
+.note{display:flex;align-items:flex-start;gap:12px;border-top:1px solid var(--line);padding-top:1rem;text-wrap:pretty}
+.note .icon{color:var(--blue);margin-top:.06rem}
+.note strong,.fine b,.small strong,.bodycopy strong{color:var(--ink)}
+.call{padding:1rem 1.25rem;gap:1rem;border-radius:15px;background:var(--wash);color:var(--paint);font-size:1rem;line-height:1.38}
+.call b{font-weight:720}
+.call .icon{width:1.45em;height:1.45em}
+.panel{border-radius:var(--radius);padding:clamp(17px,1.95vw,32px);background:white;border:1px solid var(--line);min-width:0}
+.wash{background:var(--wash);border-color:transparent}
+.split,.route,.stats,.path,.three{display:grid;gap:clamp(12px,1.5vw,26px)}
+.split{grid-template-columns:1fr 1fr}
+.three,.route,.path{grid-template-columns:repeat(3,minmax(0,1fr))}
+.stats{grid-template-columns:1fr 1fr}
+.stat dt{margin-bottom:.48rem}
+.stat dd,.value,.huge{color:var(--ink);font-size:clamp(30px,3.35vw,55px);font-weight:695;letter-spacing:-.055em;line-height:1.12}
+.value{font-size:clamp(24px,2.4vw,40px)}
+.huge{font-size:clamp(37px,4.5vw,78px)}
+.paint{color:var(--paint)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:2.2vw}
+.hero h1{font-size:clamp(44px,5.25vw,81px);line-height:1.01;letter-spacing:-.062em}
+.hero h1 span{color:var(--blue);display:block}
+.hero .lead{max-width:36ch;margin-top:1.05rem}
+#sky{width:100%;max-height:43vh}
+.route .jump{gap:.8rem;align-items:center;padding:1.16rem;background:var(--wash);border:1px solid transparent;border-radius:17px}
+.jump>span:nth-child(2){flex:1}
+.jump .mark{background:#fff9}
+.jump strong{display:block;letter-spacing:-.025em;font-size:1.11rem;line-height:1.16;margin-bottom:.24rem}
+.jump small{display:block;color:var(--paint);font-size:.82rem;line-height:1.28}
+.jump>.icon{color:var(--paint)}
+.ticket{position:relative;display:flex;flex-direction:column;justify-content:center;background:#e4f1fd;border:0;padding:clamp(25px,3.2vw,52px);overflow:hidden;min-height:260px}
+.ticketid{color:#1e5289}
+.ticket .huge{margin:.7rem 0 .55rem}
+.tear{margin:1.8rem 0 1.35rem;position:relative;border-top:2px dashed #9ab9d4}
+.tear:before,.tear:after{content:"";position:absolute;top:-15px;height:28px;width:28px;border-radius:50%;background:var(--paper)}
+.tear:before{left:calc(-1 * clamp(25px,3.2vw,52px) - 14px)}
+.tear:after{right:calc(-1 * clamp(25px,3.2vw,52px) - 14px)}
+.barcode{height:30px;width:31%;background:repeating-linear-gradient(90deg,#194679 0 2px,transparent 2px 6px,#194679 6px 10px,transparent 10px 11px,#194679 11px 12px,transparent 12px 16px,#194679 16px 22px,transparent 22px 26px)}
+.context{align-self:center;padding:0 0 0 2vw}
+.context h2{margin-bottom:.3rem}
+.line{display:flex;justify-content:space-between;align-items:baseline;gap:.7rem;font-size:.97rem;padding:.68rem 0}
+.line+.line{border-top:1px solid #12294220}
+.line b{white-space:nowrap;letter-spacing:-.018em}
+.line.total{border-top:2px solid #14354d7a;font-weight:700;font-size:1.08rem}
+.line small{display:block;color:var(--muted);margin-top:.16rem;font-size:.84em}
+.chartrow{margin-top:1.3rem}
+.chartrow .subrow{font-size:.93rem;line-height:1.25;gap:15px}
+.chartrow b{font-size:1.14rem;letter-spacing:-.03em}
+.track{background:#e9eef0;border-radius:8px;height:12px;overflow:hidden;margin-top:.55rem}
+.fill{display:block;height:100%;background:var(--bar);border-radius:inherit;width:var(--w);transform-origin:left}
+.matrix,.board{display:grid}
+.mrow{display:grid;grid-template-columns:1fr 1.85fr 1.25fr;gap:18px;padding:.76rem .8rem;align-items:center;font-size:.94rem}
+.mrow:not(:first-child){border-top:1px solid var(--line)}
+.mrow span:nth-child(2){color:var(--muted)}
+.tabhead{padding-top:.18rem;font-size:.72rem}
+.mrow .flag{display:flex;gap:.55rem;align-items:center;font-size:.85rem;font-weight:640;color:var(--rose)}
+.mrow .flag.ok{color:var(--green)}
+.mrow .icon{width:1em;height:1em}
+.hand{grid-template-columns:1.3fr 1fr;align-items:stretch;gap:3vw}
+.hand .panel{display:grid;align-content:center;gap:1rem}
+.hand .huge{font-size:clamp(34px,3.62vw,58px)}
+.sketch{display:flex;align-items:center;gap:.8rem}
+.sketch svg{color:var(--gold)}
+.sumtop{display:flex;align-items:center;justify-content:space-between;gap:1.2rem}
+.trace{align-self:center;display:grid;gap:.9rem}
+.trace .step{display:flex;align-items:center;gap:1rem}
+.trace .step+.step{padding-top:.86rem;border-top:1px solid var(--line)}
+.trace h3{margin-bottom:.15rem}
+.trace .micro{color:var(--gold)}
+.lane .mark{background:white;margin-bottom:1rem}
+.lane h2{margin-bottom:1.05rem;color:var(--paint)}
+.lane ul{list-style:none;padding:0;font-size:.96rem}
+.lane li{border-top:1px solid #163b521c;padding:.59rem 0}
+.lane li:last-child{padding-bottom:0}
+.timegrid{display:grid;grid-template-columns:1.6fr 1fr;gap:3.4vw;align-items:center}
+.key{gap:1.2rem;margin-bottom:1rem}
+.key .chip{font-size:.82rem}
+.timeRow{display:grid;grid-template-columns:1fr 1.55fr;align-items:center;gap:.9rem;padding:.6rem 0}
+.timeRow+.timeRow{border-top:1px solid var(--line)}
+.timeRow strong{font-size:.93rem;letter-spacing:-.014em}
+.hourpair{display:grid;gap:.36rem}
+.hour{display:flex;align-items:center;gap:.75rem}
+.hour i{display:block;flex:auto;min-width:0}
+.hour .fill{height:13px;border-radius:4px}
+.hour b{width:5.4em;text-align:right;color:var(--paint);font-size:.85rem;line-height:1.12}
+.hoursummary{padding:1.4rem 1.5rem}
+.hoursummary .value{font-size:clamp(32px,3.9vw,64px);color:var(--green)}
+.hoursummary .stat+.stat{margin-top:1.1rem;padding-top:1.15rem;border-top:1px solid #00665230}
+.hoursummary p{margin-top:.26rem}
+.water{display:grid;grid-template-columns:1.32fr 1fr;align-items:center;gap:3vw}
+.answer{display:grid;gap:.6rem;align-content:center}
+.answer .huge{color:var(--paint);font-size:clamp(44px,5vw,84px)}
+.answer .value{color:var(--paint)}
+.answer p{font-size:.98rem}
+.ladder .line{font-size:1rem;padding:.98rem 0}
+.ladder .line:first-child{padding-top:0}
+.ladder .line:last-child{padding-bottom:0}
+.ladder .total{color:var(--green);font-size:1.2rem}
+.ribbon{display:flex;height:23px;border-radius:6px;overflow:hidden;margin-bottom:.65rem;gap:2px}
+.ribbon i{background:var(--c);width:var(--w)}
+.licenses{gap:1.3rem}
+.licenses .panel{padding:1.3rem 1.5rem}
+.licenses h2{font-size:1.03rem}
+.licenses .line{font-size:.9rem;padding:.47rem 0}
+.introline{margin-bottom:.68rem}
+.licenses .value{font-size:clamp(28px,2.45vw,43px);margin-top:.45rem;letter-spacing:-.04em}
+.licenses .line>b{color:var(--ink)}
+.lic-total{border-top:1px solid #6340a043;padding-top:1rem;margin-top:.7rem}
+.lic-total .value{margin:.3rem 0}
+.lic-total .chip{margin-top:.6rem}
+.diff{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.textbtn{font-size:.87rem;color:var(--blue);display:inline-flex;align-items:center;gap:.43rem;font-weight:680;padding-block:.42rem}
+.textbtn .icon{width:1.14em}
+.board{gap:10px}
+.brow{display:grid;align-items:center;grid-template-columns:1.4fr 1.2fr .7fr 1fr;gap:1rem;padding:1.1rem 1.3rem;border-radius:14px;background:var(--wash)}
+.brow strong{font-size:1.04rem;line-height:1.15;letter-spacing:-.02em}
+.brow b{font-size:1.26rem;letter-spacing:-.04em}
+.brow strong:last-child{color:var(--paint);font-size:1.08rem;text-align:right}
+.brow.tabhead{padding-block:.25rem}
+.brow .hint{display:block;font-size:.78rem}
+.history{display:flex;align-items:center;gap:1rem;border-top:1px solid var(--line);padding-top:1.2rem}
+.history .mark{width:2.7rem;height:2.7rem}
+.history .small{font-size:.88rem}
+.decide h2{font-size:clamp(24px,2.16vw,36px);margin:1.3rem 0 .8rem}
+.decide .panel{padding:clamp(22px,2.7vw,42px);text-align:left}
+.decide .mark{background:white}
+.decide p{font-size:1rem}
+.decide .textbtn{color:var(--paint);margin-top:1rem}
+dialog{padding:0;border:1px solid var(--line);border-radius:22px;width:min(650px,94vw);max-height:90dvh;color:var(--ink);background:var(--paper);box-shadow:0 20px 100px #102c452b;overscroll-behavior:contain}
+dialog::backdrop{background:#061e36a6}
+body:has(dialog[open]){overflow:hidden}
+.drawerhead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:1rem 1.45rem;background:var(--paper);position:sticky;top:0;border-bottom:1px solid var(--line);z-index:1}
+.drawerhead h2{font-size:1.2rem}
+#inside{padding:1.35rem 1.5rem 1.7rem;font-size:.94rem}
+#inside p+p,#inside p+h3,#inside .src{margin-top:1rem}
+#inside h3{margin-bottom:.4rem}
+#inside a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.src{border-top:1px solid var(--line);padding-top:1rem;color:var(--muted);font-size:.86rem;overflow-wrap:anywhere}
+.list{display:grid;gap:5px}
+.list button{display:flex;align-items:center;gap:1rem;padding:.7rem .8rem;border-radius:10px;font-weight:600;min-height:46px}
+.list [aria-current]{background:var(--blueBg);color:var(--blue)}
+.list .indexnum{color:var(--blue)}
+.screenreader{position:absolute;clip-path:inset(50%);overflow:hidden;width:1px;height:1px}
+@media(hover:hover){
+ .ctl:not(:disabled):hover,.list button:hover{background:#e5eef4}
+ .ctl.dark:hover{background:var(--blue)}
+ .jump:hover{border-color:var(--paint)}
+ .jump:hover>.icon{transform:translateX(3px)}
+ .textbtn:hover{text-decoration:underline;text-underline-offset:4px}
+ #rail button:hover:before{background:var(--blue)}
+}
+@media(prefers-reduced-motion:no-preference){
+ section:not([hidden]){animation:show .32s ease-out}
+ .fill{animation:grow .7s cubic-bezier(.15,.85,.18,1)}
+ .flightline{stroke-dasharray:6 10;animation:travel 12s linear infinite}
+ .jump>.icon{transition:transform .18s}
+ @keyframes show{from{opacity:.3;transform:translateY(6px)}}
+ @keyframes grow{from{transform:scaleX(0)}}
+ @keyframes travel{to{stroke-dashoffset:-160}}
+}
+
+.switcher{display:flex;align-items:center;gap:.55rem;cursor:pointer;min-height:44px;color:var(--blue);font-weight:600;margin-bottom:.5rem}
+.switcher input{height:20px;width:20px;accent-color:var(--blue);cursor:pointer}
+.speaker{display:none;margin-top:.43rem;font-weight:430;color:var(--muted);line-height:1.4;font-size:.95em}
+.switcher:has(:checked)+.list .speaker{display:block}
+.switcher:has(:checked)+.list button{align-items:flex-start;border-top:1px solid var(--line);padding-block:1.05rem}
+.switcher:has(:checked)+.list .indexnum{margin-top:.26rem}
+
+@media(min-width:861px) and (max-height:885px){
+ :root{--base:clamp(16px,1.23vw,18px);--gap:2.75vh}
+ .mast{height:60px}.foot{min-height:66px}
+ section{padding-block:20px}
+ h1{font-size:clamp(35px,3.75vw,55px)}
+ .hero h1{font-size:clamp(41px,4.5vw,68px)}
+ .lead{font-size:clamp(17px,1.5vw,21px);margin-top:.55rem}
+ .note{padding-top:.7rem}
+ .mrow{padding-block:.6rem}
+ .licenses .panel,.lane{padding:1.06rem 1.25rem}
+ .licenses .line{padding:.37rem 0}
+ .hoursummary{padding:1rem 1.3rem}
+ .lane li{padding:.5rem 0}
+ .lane .mark{margin-bottom:.8rem}
+}
+@media(max-width:1050px){
+ :root{--edge:4.1vw}
+ .route .jump{gap:10px;padding:1.05rem .8rem}
+ .jump .mark{height:36px;width:36px;font-size:1rem}
+ .jump strong{font-size:1rem}
+ .water{grid-template-columns:1.15fr 1fr}
+ .brow{padding-inline:1rem;gap:.75rem}
+ .brow b{font-size:1.13rem}
+ .licenses .panel{padding:1.16rem}
+ .licenses .line{font-size:.86rem}
+}
+@media(max-width:860px){
+ :root{--base:16.5px;--gap:23px;--edge:4.25vw}
+ .mast{height:66px}
+ .foot{min-height:68px;gap:18px}
+ #topic{display:none}
+ .cap{min-width:0}
+ #sky{max-height:35vh}
+ .hero h1{font-size:5.45vw}
+ .hero .lead{font-size:1rem}
+ .route .jump{align-items:flex-start;flex-direction:column;position:relative;padding:1rem 1.16rem}
+ .jump>.icon{position:absolute;right:1rem;top:1.45rem}
+ .hand{grid-template-columns:1fr 1fr;align-items:center}
+ .mrow{grid-template-columns:1fr 1.55fr 1.1fr;gap:12px;font-size:.89rem;padding-inline:0}
+ .mrow.tabhead{font-size:.69rem}
+ .lane {padding:1.1rem}
+ .lane h2{font-size:1.1rem}
+ .lane li{font-size:.88rem}
+ .timegrid{grid-template-columns:1fr;gap:1.3rem}
+ .hoursummary{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+ .hoursummary .stat+.stat{margin:0;padding:0 0 0 1.2rem;border-left:1px solid #00665230;border-top:0}
+ .licenses{grid-template-columns:1fr;gap:14px}
+ .licenses .line{font-size:.93rem}
+ .licenses .panel{padding:1.2rem 1.45rem}
+ .water{grid-template-columns:1fr}
+ .answer{grid-template-columns:1fr 1fr;column-gap:1em;align-items:center}
+ .answer .value{grid-column:1/-1}
+ .brow{grid-template-columns:1.26fr 1.28fr .8fr 1fr;gap:.55rem}
+ .brow strong,.brow strong:last-child{font-size:.97rem}
+ .brow b{font-size:1.05rem}
+ .brow .hint{font-size:.73rem}
+ .diff{gap:.36rem}
+}
+@media(max-width:680px){
+ :root{--edge:5.15vw;--base:16px;--gap:19px;--radius:16px}
+ .brand small,.ctl .hide-sm{display:none}
+ .brand{letter-spacing:-.04em;gap:7px;font-size:1rem}
+ .brand svg{width:25px}
+ .mast{height:59px}
+ .tools{gap:2px}
+ .tools .ctl{font-size:.84rem;gap:6px;padding-inline:9px}
+ .tools .plain{padding-inline:8px}
+ .ctl.square{min-width:44px}
+ .ctl.dark{min-width:88px}
+ .arrows .ctl{font-size:.86rem}
+ .arrows{gap:6px}
+ .foot{min-height:64px;gap:12px}
+ #rail{gap:3px;width:auto;flex:1}
+ #rail button:before{height:4px}
+ #counter{font-size:.76rem;letter-spacing:.01em}
+ #topic{display:none}
+ header{position:relative}
+ section{padding-block:22px}
+ h1,.hero h1{font-size:clamp(31px,8.2vw,46px);line-height:1.06}
+ .eyebrow{font-size:.7rem;margin-bottom:.55rem}
+ .lead,.hero .lead{font-size:1rem;line-height:1.36;margin-top:.6rem}
+ .hero{grid-template-columns:1fr;gap:10px}
+ #sky{height:clamp(120px,23vh,240px);width:100%}
+ .three,.path,.route,.split{grid-template-columns:1fr}
+ .route{gap:8px}
+ .route .jump{flex-direction:row;align-items:center;padding:.73rem .9rem;gap:.8rem;border-radius:13px}
+ .jump strong{font-size:1.05rem;margin-bottom:.14rem}
+ .jump small{font-size:.84rem}
+ .jump>.icon{position:static}
+ .jump .mark{width:36px;height:36px;border-radius:11px}
+ .ticket{min-height:0;padding:1.4rem}
+ .tear{margin:1.25rem 0 1rem}
+ .tear:before{left:calc(-1.4rem - 14px)}
+ .tear:after{right:calc(-1.4rem - 14px)}
+ .context{padding:.55rem 0 0}
+ .chartrow{margin-top:.9rem}
+ .chartrow .subrow{font-size:.9rem}
+ .chartrow b{font-size:1rem}
+ .track{height:9px;margin-top:.4rem}
+ .huge{font-size:clamp(32px,9.1vw,51px)}
+ .call{font-size:.92rem;padding:.85rem;gap:.65rem;align-items:flex-start}
+ .call .icon{width:1.2em;height:1.2em;margin-top:2px}
+ .note{font-size:.9rem;gap:8px;padding-top:.85rem}
+ .mrow{grid-template-columns:1fr auto;gap:4px 8px;padding:.69rem 0}
+ .mrow.tabhead{display:none}
+ .mrow span:nth-child(2){grid-column:1/-1;grid-row:2}
+ .mrow .flag{font-size:.81rem;gap:.35rem}
+ .mrow b{font-size:.96rem}
+ .trace .step{gap:.76rem}
+ .trace{gap:.72rem}
+ .hand{gap:1.2rem}
+ .hand .huge{font-size:clamp(30px,8.6vw,47px)}
+ .sketch{gap:.65rem}
+ .lane{padding:.94rem 1rem}
+ .lane .mark{float:left;width:28px;height:28px;border-radius:8px;font-size:.92rem;margin:0 .6rem 0 0}
+ .lane h2{line-height:28px;margin-bottom:.48rem;font-size:1.1rem}
+ .lane ul{display:block;font-size:.93rem}
+ .lane li{display:inline;padding:0;border:0;line-height:1.45;font-size:.92rem}
+ .lane li:not(:last-child):after{content:" · ";color:var(--paint);font-weight:700}
+ .timeRow{grid-template-columns:1fr;gap:7px;padding:.6rem 0}
+ .timeRow strong{font-size:.95rem}
+ .hourpair{gap:4px}
+ .hour .fill{height:10px}
+ .hour b{font-size:.88rem}
+ .timegrid{gap:.8rem}
+ .key{margin-bottom:0;gap:1rem}
+ .hoursummary{padding:1rem;gap:.7rem}
+ .hoursummary .stat+.stat{padding-left:.7rem}
+ .stat dt{font-size:.66rem}
+ .hoursummary .value{font-size:clamp(25px,7vw,37px)}
+ .hoursummary p{font-size:.8rem}
+ .ladder .line{font-size:.94rem;padding:.8rem 0}
+ .ladder .total{font-size:1rem}
+ .answer{grid-template-columns:1fr;gap:.3rem}
+ .answer .huge{font-size:2.65rem}
+ .answer .value{font-size:1.3rem}
+ .licenses .panel{padding:1rem 1.1rem}
+ .licenses .line{font-size:.9rem;gap:5px}
+ .licenses .value{font-size:1.68rem}
+ .licenses .hint{font-size:.84rem}
+ .licenses .line small{font-size:.84em}
+ .lic-total{margin-top:.5rem;padding-top:.85rem}
+ .diff{display:grid}
+ .small{font-size:.88rem}
+ .brow.tabhead{display:none}
+ .brow{grid-template-columns:1fr auto;padding:1rem;gap:.42rem .4rem}
+ .brow b{grid-column:1;grid-row:2;font-size:clamp(19px,5.9vw,29px)}
+ .brow strong:first-child{grid-column:1/-1}
+ .brow span.hrs{grid-row:3;grid-column:1/-1;font-size:.9rem}
+ .brow strong:last-child{grid-column:2;grid-row:2;font-size:1rem}
+ .brow .hint{display:none}
+ .history{padding-top:.9rem;gap:.7rem;align-items:flex-start}
+ .history .mark{width:2.3rem;height:2.3rem}
+ .decide .panel{padding:1.13rem}
+ .decide .mark{width:2.1rem;height:2.1rem;float:left;margin-right:.6rem}
+ .decide h2{font-size:1.25rem;margin:.64rem 0;clear:both}
+ .decide .subrow{justify-content:flex-start;gap:.5rem}
+ .decide .textbtn{margin-top:.45rem}
+ .decide p{font-size:.94rem}
+ .drawerhead{padding:.8rem 1rem}
+ #inside{padding:1.1rem}
+}
+@media(max-width:359px){
+ :root{--base:15px}
+ #rail{gap:2px}.foot{gap:8px}.ctl.dark{min-width:78px;padding-inline:10px}
+ .brand{font-size:.96rem}
+ .brow strong:last-child{font-size:.85rem}
+ .brow{padding:.9rem .7rem}
+ .jump small{font-size:.8rem}
+}
+@media(orientation:landscape) and (max-height:520px){
+ .mast{height:52px}.foot{min-height:55px}
+ footer{position:relative}
+ section{padding-block:15px}
+ #sky{max-height:38vh}
+}
+ .stub{display:inline-flex;align-items:center;gap:.65rem;min-height:44px;font-weight:650;padding:.58rem .95rem;color:var(--blue);background:var(--blueBg);font-size:.9rem;border-radius:10px;margin-top:.88rem}
+ .stub:hover{background:#d1e8ff}
+ .feeMore{display:none}
+ .ledger{margin:.55rem 0}
+ .ledger .line{font-size:.9rem;padding:.42rem 0}
+ .licenses .line.total{border-top:2px solid #102a4066}
+@media screen and (min-width:861px) and (max-height:900px){
+ .brow:not(.tabhead){padding-block:.88rem}
+ .history{padding-top:.8rem}
+ .hero h1{font-size:clamp(40px,min(4.7vw,7.6vh),67px)}
+ .hero .lead{margin-top:.85rem}
+ .hero .stub{margin-top:.75rem}
+ :root{--base:clamp(16px,min(1.26vw,2.22vh),19px)}
+}
+@media screen and (min-width:861px) and (min-height:886px){
+ :root{--base:clamp(16px,min(1.34vw,2.15vh),21px)}
+}
+@media screen and (max-width:860px){
+ .licenses .feeRows,.licenses .panel:nth-child(2) .introline .hint,.diff .textbtn{display:none}
+ .licenses .feeMore{display:inline-flex;padding:0;min-height:40px}
+ .licenses .panel:first-child{padding-bottom:.42rem}
+ .licenses .line{padding:.41rem 0}
+ .licenses .introline{margin-bottom:.55rem}
+ .licenses .line.total{padding-bottom:0}
+ .lic-total{padding-top:.65rem}
+ .lic-total .chip{margin-top:.2rem}
+}
+@media screen and (max-width:680px){
+ :root{--gap:16px}
+ section{padding-block:14px}
+ .timeRow+.timeRow{padding:.31rem 0}
+ .hero h1 br{display:none}
+ .hero h1{font-size:clamp(27px,7.65vw,46px);text-wrap:initial}
+ .hero .lead{margin-top:.68rem}
+ .stub{margin-top:.76rem;font-size:.9rem}
+ .hand .panel{gap:.75rem}
+ .hand{gap:.9rem}
+ .trace .step+.step{padding-top:.6rem}
+ .trace .hint{margin-top:.18rem}
+ .timeRow{padding:.4rem 0;gap:5px}
+ .timegrid{gap:.6rem}
+ .hourpair{gap:2px}
+ .brow{padding:.78rem .95rem;gap:.2rem}
+ .brow .hint{display:block;font-size:.78rem}
+ .brow .hrs{grid-column:1!important;align-self:end;grid-row:3}
+ .brow strong:last-child{grid-column:2;grid-row:2/span 2;align-self:center}
+ .decide .panel{padding:1rem}
+ .decide h2{margin:.49rem 0}
+ .decide .textbtn{margin-top:.2rem}
+ .history .small{font-size:.86rem}
+ .licenses .panel{padding:1rem}
+ .licenses .panel:first-child{padding-bottom:.38rem}
+ .lic-total .chip{font-size:.86rem}
+ .ledger .line{font-size:.82rem}
+}
+@media screen and (max-width:364px){
+ .brow{padding:.7rem .65rem}
+ .brow .hint{font-size:.7rem}
+ .hero .eyebrow{font-size:.63rem}
+}
+@media print{
+ @page{size:landscape;margin:11mm}
+ :root{--base:12pt;--gap:6mm;--edge:0px}
+ header,footer,dialog,.textbtn,.jump>.icon{display:none!important}
+ body,main{display:block;background:white}
+ body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ section[hidden],section{display:grid!important;break-after:page;padding:0;gap:6mm;break-inside:avoid}
+ section:last-child{break-after:auto}
+ h1{font-size:29pt}.hero h1{font-size:36pt}
+ .lead{font-size:14pt}
+ .huge,.hand .huge,.answer .huge{font-size:30pt}
+ .value,.hoursummary .value,.licenses .value{font-size:21pt}
+ .timegrid{grid-template-columns:1.45fr 1fr}
+ .licenses{grid-template-columns:1fr 1fr}
+ .licenses .panel{padding:13pt}
+ .licenses .line{font-size:10.5pt;padding:.32rem 0}
+ .lic-total{margin-top:.4rem;padding-top:.6rem}
+ .lic-total .chip{margin-top:.24rem}
+ .stub>.icon:last-child{display:none}
+ .answer{display:block}
+ .mrow,.line{font-size:11pt}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden"><defs>
+<g id="arr"><path d="M4 12h16m-7-7 7 7-7 7"/></g>
+<g id="grid"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></g>
+<g id="book"><path d="M12 6Q6 3 2 5v14q4-2 10 1 6-3 10-1V5q-4-2-10 1v14"/></g>
+<g id="x"><path d="M5 5l14 14M5 19 19 5"/></g>
+<g id="info"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></g>
+<g id="paper"><path d="M5 3h10l4 4v14H5zm9 0v5h5M9 12h6m-6 4h5"/></g>
+<g id="pen"><path d="m4 16 12-12a2.8 2.8 0 0 1 4 4L8 20l-5 1zm10-10 4 4m-5 11h8"/></g>
+<g id="bolt"><path d="m14 2-11 12h8l-1 8 11-13h-8z"/></g>
+<g id="people"><circle cx="9" cy="8" r="4"/><path d="M2 20v-2q0-4 7-4t7 4v2m0-16q6 3 0 7m2 3q4 1 4 6"/></g>
+<g id="search"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></g>
+<g id="done"><path d="m3 12 6 6L21 6"/></g>
+<g id="question"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.6 2.6 0 1 1 4.2 2.1Q12 12 12 14m0 3v.2"/></g>
+<g id="pause"><path d="M8 5v14m8-14v14" stroke-width="3"/></g>
+<g id="receipt"><path d="M5 3v18l3-2 4 2 4-2 3 2V3l-3 2-4-2-4 2zm4 6h6m-6 4h6"/></g>
+<g id="clock"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 3"/></g>
+</defs></svg>
+<header><div class="wrap mast">
+ <button class="brand" data-go="1" aria-label="Return to opening screen">
+ <svg viewBox="0 0 36 36" aria-hidden="true"><path fill="#105fb3" d="m1 29 15-26 4 8-10 18z"/><path fill="#10987e" d="m13 29 9-16 4 8-4.5 8z"/><path fill="#f0b63d" d="m25 29 3-5 6 5z"/></svg>
+ IGNITE <small>FAA leadership training</small></button>
+ <div class="tools">
+  <button class="ctl plain" id="sources" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#book"/></svg>Sources</button>
+  <button class="ctl" id="menu" aria-haspopup="dialog" aria-label="All screens"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#grid"/></svg><span class="hide-sm">All screens</span></button>
+ </div>
+</div></header>
+<main class="wrap" id="stage" aria-label="FAA leadership training comparison">
+<section data-name="Overview" data-title="One FAA job, three options">
+ <div class="hero">
+  <div>
+   <div class="eyebrow">FAA training · proposed 2021 case</div>
+   <h1>What did the <br>FAA pay?<span>What could<br> change?</span></h1>
+   <p class="lead">Compare three ways to deliver the same training.</p>
+   <button class="stub" data-go="2"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#receipt"/></svg> First order · $5.14M paid <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#arr"/></svg></button>
+  </div>
+  <svg id="sky" viewBox="0 0 576 374" role="img" aria-label="An aircraft taking off above an airport control tower and runway">
+   <defs>
+    <linearGradient id="air" x2=".2" y2="1"><stop stop-color="#c1e4ff"/><stop offset="1" stop-color="#edf8ff"/></linearGradient>
+    <linearGradient id="metal" x2="0" y2="1"><stop stop-color="white"/><stop offset=".7" stop-color="#fcffff"/><stop offset="1" stop-color="#afcde4"/></linearGradient>
+    <clipPath id="horizon"><path d="M20 343v-47C20 147 124 25 281 25s271 119 271 268v50z"/></clipPath>
+    <g id="cloud"><path fill="#fff" d="M0 24q0-11 15-11 7-20 31-6 25-22 43 3 17-3 22 14z"/></g>
+    <g id="engine"><path d="m-19-7 25-3 4 20-28-2q-6-8-1-15" fill="#476f92"/><ellipse cx="8" rx="9" ry="11" fill="#d9ebfb"/><ellipse cx="9" rx="6" ry="8" fill="#102e4c"/></g>
+   </defs>
+   <g clip-path="url(#horizon)">
+    <path fill="url(#air)" d="M0 0h576v360H0z"/>
+    <circle cx="409" cy="134" r="69" fill="#ffda79"/>
+    <use href="#cloud" transform="translate(103 85) scale(.89)"/>
+    <use href="#cloud" transform="translate(421 164) scale(1.15)"/>
+    <use href="#cloud" transform="translate(-22 193) scale(1.42)"/>
+    <path d="M0 291 121 222l79 35 81-36 56 34 76-39 48 30 130-35v147H0z" fill="#bad7ee"/>
+    <path d="m0 285 75-21 52 8 122-19 98 23 126-30 109 10v94H0z" fill="#8fb6d9"/>
+    <path fill="#6296bc" d="M252 300v-27h15v-10h9v10h21v-5h46v13h30v-11h14v-7h10v21h57v-5h20v-5h10v9h84v27z"/>
+    <path fill="#68b7a2" d="M0 300h576v62H0z"/>
+    <path fill="#a2d9c2" d="M0 307h576v13H0z"/>
+    <path fill="#335677" d="m390 300 30 0 166 44H190z"/>
+    <path fill="white" d="m402 303 4 0-3 3h-6zm-9 6h8l-6 7h-12zm-19 13h15l-13 16h-28zM270 343l115-39-125 39zm227 0-69-38 76 38z"/>
+    <path fill="#325474" d="M5 310v-29h30v-14l45-15 48 15v38h21v-10h31v-15h43l13 8v26z"/>
+    <path fill="#d6edfe" d="M36 267h92v8H36zm145 19h45v4h-45z"/>
+    <path stroke="#9ac3e4" stroke-width="5" stroke-dasharray="9 4" d="M36 290h87m24 11h75"/>
+    <g stroke-linejoin="round">
+     <path d="m116 329 14-117h35l12 117z" fill="#f7fcfe"/>
+     <path d="m158 219 8 3 12 107h-27z" fill="#84a9ce"/>
+     <path d="m128 221 38 2 1 12-41-4" fill="#c1dbf0"/>
+     <path d="M119 217h57l-7 9h-42zM110 190h76l-9 27h-58z" fill="#113654"/>
+     <path d="M116 194h65l-5 13h-55z" fill="#5fc9da"/>
+     <path d="m130 193 3 17m13-17v17m17-17-3 17" stroke="#133856" stroke-width="4"/>
+     <path d="M107 189h82m-68-5h54" stroke="#224b6d" stroke-width="6"/>
+     <path d="M146 182v-34m-16 34v-19m31 19v-12" stroke="#18405c" stroke-width="2.5"/>
+     <circle cx="146" cy="148" r="4" fill="#ef7752"/>
+     <path d="M6 335h239v9H6zm8-20h78l9-8h98v28H14z" fill="#173c59"/>
+     <path d="M102 318h94" stroke="#66b1d1" stroke-width="6" stroke-dasharray="12 5"/>
+    </g>
+    <path class="flightline" d="M49 327c67-14 198-12 192-76-4-54-94-7-33 11 59 18 114-34 121-59" stroke="#1667bc" stroke-width="3" fill="none" stroke-dasharray="6 10"/>
+   </g>
+   <g transform="translate(358 130) rotate(-23)" stroke="#183e60" stroke-linejoin="round" stroke-width="2.6">
+    <path d="m-31-5-65-104h23L42-10Z" fill="#73a7d3"/>
+    <path fill="#1264af" d="m-96-109 12-8 8 1 2 7z"/>
+    <path d="m-119-16-18-53h19l41 51" fill="#1066bf"/>
+    <path d="m-119-49 20 23" stroke="white" stroke-width="5"/>
+    <use href="#engine" transform="translate(-15 -56) scale(1.18)"/>
+    <path d="m-139-21 213-2q33 0 56 23 20 22-31 24L-75 18l-57-19Z" fill="url(#metal)"/>
+    <path d="M86-19q11 0 25 8H86z" fill="#173c59"/>
+    <path d="M-68-7H71" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 12"/>
+    <path d="M-124-5Q-12 16 129 6" stroke="#1e83dc" stroke-width="4" fill="none"/>
+    <path d="m-111-11-42 31h20l60-25Z" fill="#9cc7e6"/>
+    <path d="M-13 1 47 2-89 95l-24-3Z" fill="#fbfdff"/>
+    <path d="m-86 82 99-70-111 70Z" stroke="none" fill="#c1daef"/>
+    <path d="m-113 92 24 3-14 5-14-4z" fill="#1762a4"/>
+    <use href="#engine" transform="translate(-4 38) scale(1.28)"/>
+   </g>
+   <path d="M11 344h551" stroke="#173c59" stroke-width="3.5" stroke-linecap="round"/>
+  </svg>
+ </div>
+ <div class="route">
+  <button class="jump gold" data-go="4"><span class="mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#pen"/></svg></span><span><strong>By hand</strong><small>Staff work without IGNITE</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#arr"/></svg></button>
+  <button class="jump green" data-go="7"><span class="mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#bolt"/></svg></span><span><strong>DMS with IGNITE</strong><small>DMS delivers the work</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#arr"/></svg></button>
+  <button class="jump purple" data-go="8"><span class="mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#people"/></svg></span><span><strong>License IGNITE</strong><small>Your team does the work</small></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#arr"/></svg></button>
+ </div>
+</section>
+
+<section hidden data-name="Public record" data-title="What the FAA paid">
+ <div>
+  <div class="eyebrow">Public record · FAA order</div>
+  <h1>What did the FAA pay?</h1>
+  <p class="lead">The FAA reported $5.14 million in payments for the first order.</p>
+ </div>
+ <div class="split">
+  <div class="ticket panel blue">
+   <div class="subrow"><b class="ticketid">First order · reported outlay</b><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#receipt"/></svg></div>
+   <div class="huge">$5,144,230.42</div>
+   <b>Nov 9, 2021 – Oct 30, 2022</b>
+   <div class="tear"></div>
+   <div class="subrow"><div><div class="ticketid">FAA · 6973GH22F00090</div><div class="hint">Source · USAspending</div></div><div class="barcode" aria-hidden="true"></div></div>
+  </div>
+  <div class="context blue">
+   <h2>The full contract</h2>
+   <p class="small">The six orders include the first one.</p>
+   <div class="chartrow"><div class="subrow"><span>Contract ceiling</span><b>$40.99M</b></div><div class="track"><i class="fill" style="--w:100%;--bar:#9fb6c7"></i></div></div>
+   <div class="chartrow"><div class="subrow"><span>Funds committed</span><b>$27.17M</b></div><div class="track"><i class="fill" style="--w:66.296%;--bar:#71aadf"></i></div></div>
+   <div class="chartrow"><div class="subrow"><span>Reported payments</span><b>$20.79M</b></div><div class="track"><i class="fill" style="--w:50.73%;--bar:var(--blue)"></i></div></div>
+  </div>
+ </div>
+ <div class="note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#info"/></svg><p><strong>What did that buy?</strong> The payment alone doesn’t tell us how many classes or hours it covered.</p></div>
+</section>
+<section hidden data-name="Scope check" data-title="Do the workloads match?">
+ <div>
+  <div class="eyebrow">Evidence check · 2021 procurement</div>
+  <h1>Are we pricing the same work?</h1>
+  <p class="lead">The request lists possible work. The order breakdown is missing.</p>
+ </div>
+ <div class="matrix" role="table" aria-label="Comparison between the saved estimate and first order evidence">
+  <div class="mrow tabhead" role="row"><span role="columnheader">What to match</span><span role="columnheader">Case used here</span><span role="columnheader">First order evidence</span></div>
+  <div class="mrow" role="row"><b role="cell">Purchase</b><span role="cell">FAA leadership training, 2021 award</span><span role="cell" class="flag ok"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#done"/></svg>Order identified</span></div>
+  <div class="mrow" role="row"><b role="cell">Time period</b><span role="cell">12 months of work in the estimate</span><span role="cell" class="flag"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#question"/></svg>Dates differ</span></div>
+  <div class="mrow" role="row"><b role="cell">Teaching &amp; rooms</b><span role="cell">1,158 teaching days · 857 room days</span><span role="cell" class="flag"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#question"/></svg>Counts missing</span></div>
+  <div class="mrow" role="row"><b role="cell">Course work</b><span role="cell">12,920 design hours + 1,000 for updates</span><span role="cell" class="flag"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#question"/></svg>Hours missing</span></div>
+  <div class="mrow" role="row"><b role="cell">Two specialists</b><span role="cell">700 hours each vs. 940 allowed</span><span role="cell" class="flag"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#question"/></svg>Hours missing</span></div>
+  <div class="mrow" role="row"><b role="cell">Travel &amp; materials</b><span role="cell">Estimated separately</span><span role="cell" class="flag"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#question"/></svg>Breakdown missing</span></div>
+ </div>
+ <div class="call rose"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#search"/></svg><p><b>Historical savings are unverified.</b> We can compare three estimates for the same proposed work.</p></div>
+</section>
+<section hidden data-name="By hand" data-title="The manual estimate">
+ <div>
+  <div class="eyebrow">Manual estimate · one year</div>
+  <h1>What would it cost by hand?</h1>
+  <p class="lead">Price each task, then add the other costs of delivery.</p>
+ </div>
+ <div class="split hand">
+  <div class="trace gold">
+   <div class="micro">One example · course development</div>
+   <div class="step"><span class="mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#paper"/></svg></span><div><h3>Instructional designer</h3><p class="hint">The FAA pricing sheet lists 5,640 hours.</p></div></div>
+   <div class="step"><span class="mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#clock"/></svg></span><div><h3>Hours × local labor rate</h3><p class="hint">Washington, DC area median wage. No grade specified.</p></div></div>
+   <div class="step"><span class="mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#receipt"/></svg></span><div><h3>$625,445.13 for this line</h3><p class="hint">Includes benefits, overhead and other bid costs.</p></div></div>
+  </div>
+  <div class="panel wash gold">
+   <div class="chip">Whole job · manual price</div>
+   <div class="huge">$10,206,116.39</div>
+   <div class="stats">
+    <dl class="stat"><dt>Paid hours</dt><dd>66,085</dd></dl>
+    <dl class="stat"><dt>Price lines</dt><dd>32</dd></dl>
+   </div>
+   <div class="bodycopy">Includes teaching, staff, classrooms, travel and materials.</div>
+  </div>
+ </div>
+ <div class="note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#info"/></svg><p><strong>Same work, same rates.</strong> Only the way the work gets done changes.</p></div>
+</section>
+<section hidden data-name="Eligibility" data-title="What IGNITE can speed up">
+ <div>
+  <div class="eyebrow">Eligibility · task by task</div>
+  <h1>Where can IGNITE save time?</h1>
+  <p class="lead">The same people do the work. Four price lines already include time savings.</p>
+ </div>
+ <div class="three">
+  <div class="lane panel green wash"><span class="mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#bolt"/></svg></span><h2>Counted here</h2><ul>
+   <li>Instructional design</li><li>E-learning design</li><li>Instructor development work</li><li>Minor course updates</li>
+  </ul></div>
+  <div class="lane panel rose wash"><span class="mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#search"/></svg></span><h2>Check who does it</h2><ul>
+   <li>Graphics and diagrams</li><li>Writing and editing</li><li>Lesson plans and slides</li><li>Audio, video and interactions</li>
+  </ul></div>
+  <div class="lane panel blue wash"><span class="mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#pause"/></svg></span><h2>Held constant</h2><ul>
+   <li>Teaching live classes</li><li>Rooms and equipment</li><li>Travel and materials</li><li>Program support</li>
+  </ul></div>
+ </div>
+ <div class="note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#info"/></svg><p><strong>Count each task once.</strong> If a designer’s estimate already includes a faster diagram draft, we can’t credit that same draft to a graphic artist again.</p></div>
+</section>
+<section hidden data-name="Hours" data-title="Where the hours go">
+ <div>
+  <div class="eyebrow">Human work · modeled hours</div>
+  <h1>How do we get 4,842 hours back?</h1>
+  <p class="lead">Four tasks save an estimated 4,842.33 hours.</p>
+ </div>
+ <div class="timegrid">
+  <div>
+   <div class="key"><span class="chip gold">By hand</span><span class="chip green">With IGNITE</span></div>
+    <div class="timeRow"><strong>Instructional designer</strong>
+     <div class="hourpair"><div class="hour gold"><i aria-hidden="true"><span class="fill" style="--w:100.000%"></span></i><span class="screenreader">By hand</span><b>5,640</b></div><div class="hour green"><i aria-hidden="true"><span class="fill" style="--w:68.988%"></span></i><span class="screenreader">With IGNITE</span><b>3,890.95</b></div></div>
+    </div>
+    <div class="timeRow"><strong>E-learning designer</strong>
+     <div class="hourpair"><div class="hour gold"><i aria-hidden="true"><span class="fill" style="--w:73.759%"></span></i><span class="screenreader">By hand</span><b>4,160</b></div><div class="hour green"><i aria-hidden="true"><span class="fill" style="--w:39.384%"></span></i><span class="screenreader">With IGNITE</span><b>2,221.24</b></div></div>
+    </div>
+    <div class="timeRow"><strong>Instructor-developer</strong>
+     <div class="hourpair"><div class="hour gold"><i aria-hidden="true"><span class="fill" style="--w:55.319%"></span></i><span class="screenreader">By hand</span><b>3,120</b></div><div class="hour green"><i aria-hidden="true"><span class="fill" style="--w:38.163%"></span></i><span class="screenreader">With IGNITE</span><b>2,152.41</b></div></div>
+    </div>
+    <div class="timeRow"><strong>Minor updates</strong>
+     <div class="hourpair"><div class="hour gold"><i aria-hidden="true"><span class="fill" style="--w:17.730%"></span></i><span class="screenreader">By hand</span><b>1,000</b></div><div class="hour green"><i aria-hidden="true"><span class="fill" style="--w:14.416%"></span></i><span class="screenreader">With IGNITE</span><b>813.07</b></div></div>
+    </div>
+  </div>
+  <div class="panel wash green hoursummary">
+   <div class="stat"><div class="value">34.79%</div><h3>fewer hours on these four lines</h3><p class="small">13,920 → 9,077.67 hours</p></div>
+   <div class="stat"><div class="value">7.33%</div><h3>fewer hours on the whole job</h3><p class="small">66,085 → 61,242.67 hours</p></div>
+  </div>
+ </div>
+ <div class="note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#clock"/></svg><p><strong>Count human time.</strong> Include setup, prompts, monitoring, review and fixes. Exclude unattended processing.</p></div>
+</section>
+<section hidden data-name="DMS delivery" data-title="DMS delivers with IGNITE">
+ <div>
+  <div class="eyebrow">Service option · one year</div>
+  <h1>DMS delivers with IGNITE</h1>
+  <p class="lead">The four tasks that take less time account for 15.12% of the manual price.</p>
+ </div>
+ <div class="water">
+  <div class="ladder">
+   <div class="line"><span class="chip gold">By hand</span><b>$10,206,116.39</b></div>
+   <div class="line"><span>Reduction before hosting<small>AI usage is already included</small></span><b>−$532,068.33</b></div>
+   <div class="line"><span>IGNITE server<small>12 months</small></span><b>+$7,413.32</b></div>
+   <div class="line total"><span>DMS price</span><b>$9,681,461.38</b></div>
+  </div>
+  <div class="answer panel wash green">
+   <div class="huge">5.14%</div>
+   <p><b>lower than the manual estimate</b></p>
+   <div class="value">$524,655.01 less</div>
+  </div>
+ </div>
+ <div>
+  <div class="ribbon" role="img" aria-label="Of the manual price, 15.12% is in the four lines that change and 84.88% is elsewhere."><i style="--w:15.125%;--c:var(--greenBar)"></i><i style="--w:84.875%;--c:#d4e0e7"></i></div>
+  <div class="small"><strong>About 85% of the price stays in place.</strong> The customer buys the service. There’s no separate IGNITE license fee.</div>
+ </div>
+</section>
+<section hidden data-name="Licensing" data-title="Your team licenses IGNITE">
+ <div>
+  <div class="eyebrow">License option · illustrative terms</div>
+  <h1>Your team licenses IGNITE</h1>
+  <p class="lead">Your team does the work. DMS hosts the software.</p>
+ </div>
+ <div class="split licenses">
+  <div class="panel">
+   <div class="introline"><h2>1 &nbsp; What DMS would bill</h2><div class="hint">9 assumed authors · one year</div></div>
+   <div class="feeRows"><div class="line"><span>Licenses<small>9 × $16,845.48 per year</small></span><b>$151,609.32</b></div>
+   <div class="line"><span>Hosting</span><b>$7,413.32</b></div>
+   <div class="line"><span>Introductory class</span><b>$1,022.20</b></div>
+   <div class="line"><span>AI usage</span><b>$4,919.57</b></div>
+   </div>
+   <div class="line total"><span>License bill</span><b>$164,964.41</b></div>
+   <p class="hint feeRows">Includes maintenance, upgrades and standard support.</p>
+   <button class="textbtn feeMore" data-detail="8">See the four charges <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#arr"/></svg></button>
+  </div>
+  <div class="panel wash purple">
+   <div class="introline"><h2>2 &nbsp; What the whole job would cost</h2><div class="hint">Your work and purchases, plus the bill</div></div>
+   <div class="line"><span>Work and purchases</span><b>$9,669,128.49</b></div>
+   <div class="line"><span>Time in class<small>9 people × 14 hours</small></span><b>+$13,972.71</b></div>
+   <div class="line"><span>License bill</span><b>+$164,964.41</b></div>
+   <div class="lic-total"><h3>Customer total</h3><div class="value paint">$9,848,065.61</div>
+   <div class="chip">3.51% below the manual estimate</div></div>
+  </div>
+ </div>
+ <div class="diff"><p class="small">All bid rates include profit. Your staffing costs may differ.</p>
+  <button class="textbtn" data-detail="8">How the license works <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#arr"/></svg></button></div>
+</section>
+<section hidden data-name="Comparison" data-title="All three modeled prices">
+ <div>
+  <div class="eyebrow">Comparison · one modeled year</div>
+  <h1>Three ways to deliver the work</h1>
+  <p class="lead">At these rates, DMS delivery costs $166,604.23 less than running IGNITE yourself.</p>
+ </div>
+ <div class="board" role="table" aria-label="Cost and hours for three modeled options, compared to the manual estimate">
+  <div class="brow tabhead" role="row"><span role="columnheader">Who delivers</span><span role="columnheader">Whole job</span><span role="columnheader">Hours</span><span role="columnheader" style="text-align:right">vs. manual</span></div>
+  <div class="brow gold" role="row"><strong role="cell" class="chip">By hand</strong><b role="cell">$10,206,116.39</b><span role="cell" class="hrs">66,085 <small>h</small></span><strong role="cell">Baseline</strong></div>
+  <div class="brow green" role="row"><strong role="cell" class="chip">DMS with IGNITE</strong><b role="cell">$9,681,461.38</b><span role="cell" class="hrs">61,242.67 <small>h</small></span><strong role="cell">5.14% less<span class="hint">$524,655.01 less</span></strong></div>
+  <div class="brow purple" role="row"><strong role="cell" class="chip">Your team with IGNITE</strong><b role="cell">$9,848,065.61</b><span role="cell" class="hrs">61,368.67 <small>h</small></span><strong role="cell">3.51% less<span class="hint">$358,050.78 less</span></strong></div>
+ </div>
+ <div class="history blue"><span class="mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#receipt"/></svg></span><div><h3>FAA first order · $5,144,230.42 paid</h3><p class="small"><strong>Historical savings are unverified.</strong> Both percentages compare against the manual estimate.</p></div></div>
+ <p class="small">Bid rates include profit. Your own staffing costs could change the ranking.</p>
+</section>
+<section hidden data-name="Decisions" data-title="Two decisions for the review">
+ <div>
+  <div class="eyebrow">Review · two decisions</div>
+  <h1>What would settle the comparison?</h1>
+  <p class="lead">Choose the order and the cost assumptions.</p>
+ </div>
+ <div class="split decide">
+  <div class="panel wash blue">
+   <div class="subrow"><span class="mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#receipt"/></svg></span><span class="micro paint">01 · Historical order</span></div>
+   <h2>Which FAA order should we use, and what did it cover?</h2>
+   <p>Match the year, class days, course work and reimbursed costs.</p>
+   <button class="textbtn" data-go="3">Review the scope <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#arr"/></svg></button>
+  </div>
+  <div class="panel wash purple">
+   <div class="subrow"><span class="mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#people"/></svg></span><span class="micro paint">02 · License assumptions</span></div>
+   <h2>Whose labor rates should we use, and who would host IGNITE?</h2>
+   <p>Confirm the team size, its labor costs and the host.</p>
+   <button class="textbtn" data-go="8">Review the license <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#arr"/></svg></button>
+  </div>
+ </div>
+ <div class="note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#info"/></svg><p><strong>Projected savings only.</strong> Actual FAA savings are still unknown.</p></div>
+</section>
+</main>
+<footer>
+ <div class="wrap foot">
+  <div class="cap"><span id="counter">01 / 10</span><span id="topic">Overview</span></div>
+  <nav id="rail" aria-label="Jump to a screen"></nav>
+  <div class="arrows">
+   <button id="b" class="ctl square" aria-label="Previous screen" disabled><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#arr" transform="rotate(180 12 12)"/></svg></button>
+   <button id="n" class="ctl dark"><span id="nextText">Next</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#arr"/></svg></button>
+  </div>
+ </div>
+</footer>
+<div class="screenreader" role="status" id="announce"></div>
+<dialog id="drawer" aria-labelledby="drawerTitle">
+ <div class="drawerhead"><h2 id="drawerTitle">All screens</h2><button class="ctl square" id="close" aria-label="Close" autofocus><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#x"/></svg></button></div>
+ <div id="inside"></div>
+</dialog>
+
+<template id="details">
+ <div>
+  <h3>Which contract is this?</h3>
+  <p>This case uses the FAA Leadership and Learning Institute’s June 2021 statement of work, solicitation 6973GH-21-R-00093 and DMS award 6973GH22D00006. Confirm the procurement cycle before matching a payment. Older solicitation quantities are excluded.</p>
+  <p>One real order supplies context. The three alternatives use a saved estimate of one year of proposed work. None represents an actual purchase of IGNITE.</p>
+  <p class="src">Sources · FAA FLLI Learning Services statement of work, June 1, 2021, §§1–2. USAspending award and order records, checked December 30, 2026. Saved service estimate, December 27, 2026. License model, December 30, 2026.</p>
+ </div>
+ <div>
+  <h3>One order within a larger award</h3>
+  <p>Order 6973GH22F00090 covers November 9, 2021 through October 30, 2022. Its reported obligation and outlay are both $5,144,230.42. They describe the same money at different stages.</p>
+  <p>The parent award’s base and all options total $40,988,007.00. Across six child orders, obligations total $27,173,341.25 and reported outlays total $20,793,013.65. Obligations are commitments. Outlays are reported payments. The ceiling cannot tell us what the FAA spent in any single year.</p>
+  <p class="src">USAspending · December 30, 2026 snapshot. Open the federal records online for the <a href="https://api.usaspending.gov/api/v2/awards/CONT_IDV_6973GH22D00006_6920/" target="_blank" rel="noopener noreferrer">parent award</a>, <a href="https://api.usaspending.gov/api/v2/idvs/amounts/CONT_IDV_6973GH22D00006_6920/" target="_blank" rel="noopener noreferrer">six orders combined</a> and <a href="https://api.usaspending.gov/api/v2/awards/CONT_AWD_6973GH22F00090_6920_6973GH22D00006_6920/" target="_blank" rel="noopener noreferrer">first order</a>.</p>
+ </div>
+ <div>
+  <h3>What still needs to match?</h3>
+  <p>The first order covers slightly less than 12 months. Actual quantities, modifications, credits, one-time transition costs and reimbursement details need to reconcile to the payment for this period. Compare dollars from the same price year.</p>
+  <p>The teaching total is 320 + 520 + 95 + 223 days. The model includes 857 firm classroom days. Another 857 are potential additions. The sheet lists 940 hours each for a coach and a psychologist. The model uses 700 each.</p>
+  <p>The sheet’s $855,511 for travel and $491,768 for materials are evaluation allowances. The estimate uses its own inputs. Check actual reimbursements and the no-fee travel terms separately.</p>
+  <p class="src">FAA · FLLI Pricing Matrix, June 1, 2021. Instructional Services rows 7–10, TEP rows 19–20, 25–27, 46–52 and ODCs rows 5, 8, 13–14. Solicitation clause 3.2.4-20 distinguishes estimates from ordered quantities.</p>
+ </div>
+ <div>
+  <h3>How the manual line is built</h3>
+  <p>The pricing matrix lists 5,640 instructional designer hours for major course development. The rate starts with the area median for instructional coordinators. The estimate applies benefits, overhead, administration, reserve and profit to arrive at the $625,445.13 selling price.</p>
+  <p>Minor updates appear on a separate line. The model assumes 1,000 hours for that work. Holding the labor rate constant lets us isolate the effect of faster work.</p>
+  <p class="src">FLLI Pricing Matrix TEP, cell D25. Saved estimate, revision 1, December 27, 2026. Wage reference · <a href="https://data.bls.gov/oes/#/area/0047900/2025" target="_blank" rel="noopener noreferrer">BLS May 2025 OEWS</a>, SOC 25-9031, Washington–Arlington–Alexandria, DC–VA–MD–WV. The exact wage and individual adjustments remain unverified for this saved line. The selling price cannot establish the wage.</p>
+ </div>
+ <div>
+  <h3>Credit a task only once</h3>
+  <p>Check the output, the worker responsible, the available IGNITE capability, any restrictions and the time still needed for review. Split drafting, integration and final approval when different people contribute.</p>
+  <p>The FAA requests editing, graphics and interactive materials. The saved estimate holds the publications designer and editor hours constant. Some image work may already be credited to course designers. Check the assignment before adding savings.</p>
+  <p>Where timing is uncertain, show that uncertainty. A tool being available does not guarantee a reduction in paid hours.</p>
+  <p class="src">FAA · FLLI statement of work, §§2.1.2, 2.3.1, 2.3.2 and 2.4.4. Saved service estimate, course and publications lines. The example excludes potential savings from future features.</p>
+ </div>
+ <div>
+  <h3>Two denominators, one time difference</h3>
+  <p>On course work, 13,920.00 − 9,077.67 = 4,842.33 hours. Dividing by the starting course hours gives 34.79%. Dividing by all 66,085 paid hours gives 7.33%.</p>
+  <p>Both sets of bars use the same scale. These are modeled reductions in effort. Any required supervision or waiting still counts. The team reviews the output and retains responsibility for quality.</p>
+  <p>Saving time on a fixed commitment can free capacity without changing the invoice. A measured productivity gain would need a timed comparison of the same output and quality.</p>
+  <p class="src">Saved FAA service estimate · one-year reading, revision 1. FLLI Pricing Matrix TEP, D25–27, plus the assumed minor-update hours.</p>
+ </div>
+ <div>
+  <h3>How time reaches the price</h3>
+  <p>Four lines move from $1,543,651.81 to $1,011,583.49. Their starting share is 15.12% of the whole manual estimate. They include tasks that still need people.</p>
+  <p>The four lines fall by $532,068.32. Rounding on executive coaching accounts for the extra cent, with no change in coaching hours. The assisted total before the server is $9,674,048.06. Adding the server once brings it to $9,681,461.38.</p>
+  <p>Subtract that from $10,206,116.39 and divide the difference by $10,206,116.39. That gives 5.14% below the manual estimate.</p>
+  <p class="src">Saved FAA service estimate · 32 priced lines plus the server. Both alternatives include live teaching. No class days have been converted to online delivery.</p>
+ </div>
+ <div>
+  <h3>What makes up the $164,964.41 bill?</h3>
+  <div class="ledger"><div class="line"><span>9 seats × $16,845.48</span><b>$151,609.32</b></div>
+  <div class="line"><span>Hosting</span><b>$7,413.32</b></div>
+  <div class="line"><span>Introductory class</span><b>$1,022.20</b></div>
+  <div class="line"><span>AI usage</span><b>$4,919.57</b></div></div>
+  <p>Maintenance, upgrades and standard support are included.</p>
+  <h3>Who needs access?</h3>
+  <p>Four instructional designers, three e-learning designers and two instructor-developers give nine assumed users. Learners do not need author seats for this illustration.</p>
+  <h3>What can vary?</h3>
+  <p>The model allows per-seat or flat annual pricing. It assumes a five-seat minimum for per-seat billing, with volume bands starting at 11 and 21 for applicable rates. A longer term can add another year of seats. These are illustrative terms. DMS pricing approval is unverified.</p>
+  <h3>Who pays for what?</h3>
+  <p>The $1,022.20 class charge covers instruction. Attending costs the customer another 126 hours, valued at $13,972.71. That brings the workload to 61,368.67 hours.</p>
+  <p>The work subtotal excludes $7,413.32 of hosting and $4,919.57 of AI usage because both are on the license bill. DMS hosts in this example. Customer hosting would require separate cost and feasibility checks.</p>
+  <p class="src">IGNITE · FAA license estimate, one year and nine seats, December 30, 2026 model. All prices are estimates. Use the customer’s actual staffing costs before choosing an option.</p>
+ </div>
+ <div>
+  <h3>What each percentage means</h3>
+  <p>Manual estimate minus the alternative, divided by the manual estimate. DMS delivery reduces the price by $524,655.01. Customer operation reduces it by $358,050.78. The difference between those reductions is $166,604.23.</p>
+  <p>For internal savings, compare your own manual and assisted teams at consistent rates. The common bid rates here include profit. A different cost basis could reverse the ranking.</p>
+  <p>For a historical comparison, first reconcile the ordered work and period. Then compare each complete estimate with the matched payments, showing both the manual estimation error and the projected difference with IGNITE. Either could be an increase.</p>
+  <p class="src">Sources · Saved FAA service and license estimates. Both figures are modeled for one year. The first order is separate historical evidence, with no verified like-for-like comparison yet.</p>
+ </div>
+ <div>
+  <h3>Minimum evidence for the next comparison</h3>
+  <p>Confirm the order identifier, dates and procurement year. A redacted breakdown of accepted quantities and paid amounts by service would let us check the match. Include changes, refunds, startup and reimbursed costs.</p>
+  <p>For the license case, confirm the number of authors, term, cost basis and hosting responsibility. Aggregate role rates are enough. Individual payroll records are unnecessary.</p>
+  <p>If only part of the order can be matched, compare just that part. If there is no match, keep the modeled prices and leave historical savings unverified.</p>
+  <p class="src">Reference · FAA FLLI scope and pricing matrix, June 2021. Order 6973GH22F00090. Model assumptions are summarized in the sources for each screen.</p>
+ </div>
+</template>
+<script>
+(() => {
+ 'use strict';
+ const byId = id => document.getElementById(id);
+ const pages = [...document.querySelectorAll('#stage > section')];
+ const drawer = byId('drawer'), inside = byId('inside'), rail = byId('rail');
+ const pad = value => String(value).padStart(2,'0');
+ const notes = [
+  "Let’s start with a real FAA order. We’ll look at the payment, then compare three ways to deliver the training, including a license for your team.",
+  "The FAA reported paying just over $5.14 million on this order. It’s already included in the six orders. The ceiling sets an upper limit. The payment tells us what went out.",
+  "Do we have the same workload? The sheet allows 940 hours for each specialist. Our estimate uses 700. We need the actual order details to know how many hours were bought.",
+  "We start by pricing everything by hand. Take the instructional designer. The FAA sheet gives us the hours. We apply local wages and add the costs of delivering the work.",
+  "People still do the work. IGNITE speeds up parts of it. We count each task once. For example, a diagram draft might already be in the designer’s time saving.",
+  "The four lines save about a third of their hours. Across the whole job, that’s just over seven percent. People still have to prepare inputs, review the result and make corrections.",
+  "Those four lines account for about fifteen percent of the original price. Add hosting once and the estimate falls by about five percent. DMS delivers the work and pays for usage.",
+  "With a license, your team delivers. Nine authors cost about $165,000 for access and related services. Include the work, purchases and time in training, and the full estimate reaches $9.85 million.",
+  "At the same bid rates, DMS delivery costs roughly $167,000 less than doing it yourselves with a license. Your internal rates could change that. Both percentages use the manual estimate.",
+  "Which order should we check, and what did it cover? For the license option, whose labor rates and hosting costs should we use? Those answers determine what we can compare."
+];
+ let notesVisible = false;
+ let current = 0;
+ function target(){
+   const n = Number(location.hash.slice(1));
+   return Number.isInteger(n) && n >= 1 && n <= pages.length ? n : 1;
+ }
+ function present(n, keyboard=false) {
+   if(!Number.isInteger(n) || n<1 || n>pages.length) return;
+   if(drawer.open) drawer.close();
+   const page = pages[n-1];
+   current = n;
+   pages.forEach((s,i)=>{
+     s.hidden=i!==n-1;
+     const dot = rail.children[i];
+     if(i===n-1) dot.setAttribute('aria-current','step');
+     else dot.removeAttribute('aria-current');
+     dot.classList.toggle('done',i+1<n);
+   });
+   byId('b').disabled = n===1;
+   byId('nextText').textContent = n===pages.length ? 'Restart' : 'Next';
+   byId('topic').textContent = page.dataset.name;
+   byId('counter').textContent = pad(n)+' / '+pad(pages.length);
+   byId('announce').textContent = 'Screen '+n+' of '+pages.length+'. '+page.dataset.title;
+   document.title = page.dataset.title + ' · FAA · IGNITE';
+   if(location.hash!=='#'+n) {
+     try { history.replaceState(null,'','#'+n); }
+     catch { location.hash=String(n); }
+   }
+   if(keyboard) page.focus({preventScroll:true});
+   window.scrollTo(0,0);
+ }
+ function modal(index){
+   inside.replaceChildren();
+   if(index) {
+     byId('drawerTitle').textContent = pad(index)+'  /  Sources & math';
+     inside.append(byId('details').content.children[index-1].cloneNode(true));
+   } else {
+     byId('drawerTitle').textContent='All screens';
+     const list=document.createElement('div');
+     list.className='list';
+     const switcher = document.createElement('label'), show = document.createElement('input');
+     switcher.className = 'switcher';
+     show.type = 'checkbox';
+     show.checked = notesVisible;
+     show.onchange = () => { notesVisible = show.checked; };
+     switcher.append(show, document.createTextNode('Show presenter notes'));
+     inside.append(switcher);
+     pages.forEach((s,i)=>{
+       const button=document.createElement('button'), label=document.createElement('span');
+       button.dataset.go=i+1;
+       label.className='indexnum';
+       label.textContent=pad(i+1);
+       const text = document.createElement('span'), note = document.createElement('span');
+       note.className='speaker';
+       note.textContent=notes[i];
+       text.append(document.createTextNode(s.dataset.title),note);
+       button.append(label,text);
+       if(i+1===current) button.setAttribute('aria-current','step');
+       list.append(button);
+     });
+     inside.append(list);
+   }
+   drawer.showModal();
+   drawer.scrollTop=0;
+ }
+ pages.forEach((s,i)=>{
+   const button=document.createElement('button');
+   button.setAttribute('aria-label', 'Screen '+(i+1)+' · '+s.dataset.title);
+   button.dataset.go=i+1;
+   rail.append(button);
+   s.tabIndex=-1;
+   const h=s.querySelector('h1');
+   h.id='title'+(i+1);
+   s.setAttribute('aria-labelledby',h.id);
+ });
+ byId('menu').onclick=()=>modal(0);
+ byId('sources').onclick=()=>modal(current);
+ byId('close').onclick=()=>drawer.close();
+ drawer.addEventListener('click',e=>{
+   if(e.target!==drawer)return;
+   const r=drawer.getBoundingClientRect();
+   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) drawer.close();
+ });
+ document.addEventListener('click',e=>{
+   const b=e.target.closest('button');
+   if(!b)return;
+   if(b.dataset.go)present(Number(b.dataset.go),e.detail===0);
+   if(b.dataset.detail)modal(Number(b.dataset.detail));
+ });
+ byId('b').onclick=()=>present(current-1);
+ byId('n').onclick=()=>present(current===pages.length?1:current+1);
+ window.addEventListener('hashchange',()=>{if(location.hash!=='#'+current)present(target())});
+ document.addEventListener('keydown',e=>{
+   if(e.ctrlKey||e.altKey||e.metaKey||drawer.open||e.defaultPrevented)return;
+   const actions={ArrowRight:current+1,PageDown:current+1,ArrowLeft:current-1,PageUp:current-1,Home:1,End:pages.length};
+   if(e.key==='m'||e.key==='M')modal(0);
+   else if(e.key==='?')modal(current);
+   else if(Object.hasOwn(actions,e.key))present(actions[e.key],true);
+   else return;
+   e.preventDefault();
+ });
+ const stage=byId('stage');
+ let touch=null;
+ stage.addEventListener('touchstart',e=>{
+   touch=e.touches.length===1?e.touches[0]:null;
+ },{passive:true});
+ stage.addEventListener('touchcancel',()=>{touch=null});
+ stage.addEventListener('touchend',e=>{
+   if(!touch||!e.changedTouches.length||drawer.open)return;
+   const pt=e.changedTouches[0],dx=pt.clientX-touch.clientX,dy=pt.clientY-touch.clientY;
+   touch=null;
+   if(Math.abs(dx)>52&&Math.abs(dx)>1.55*Math.abs(dy)&&(!window.visualViewport||window.visualViewport.scale<=1.01))present(current+(dx<0?1:-1));
+ },{passive:true});
+ present(target());
+})();
+</script>
+</body>
+</html>
